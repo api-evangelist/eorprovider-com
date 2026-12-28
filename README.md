@@ -64,5 +64,110 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-EOR Provider is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://eorprovider.com/
+EOR Provider is an independent comparison site that aggregates publicly available information about Employer of Record (EOR) service providers. It presents neutral rankings, pricing, coverage and terms without paid placement or affiliate links. Data is sourced directly from each provider's published pages and public directories, with every figure linked to its source and regularly updated. The site also offers a public API for accessing the compiled provider data.
+
+**Areas:** Company · Employer-of-Record · Comparison · API · Data-aggregation
+
+## EOR Provider on APIs.io
+
+Everything profiled for EOR Provider is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/eorprovider-com/](https://apis.io/providers/eorprovider-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [EOR Provider API](https://apis.io/apis/eorprovider-com/eor-provider-api/) — Public read‑only API providing compiled EOR provider data as described on the developer portal.
+- [EOR Provider API](https://apis.io/apis/eorprovider-com/eorprovider-com-api/) — EOR Provider API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-28); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [EOR Provider API Rules](https://apis.io/rules/eorprovider-com/eorprovider-com-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [EOR Provider Domain Security](https://apis.io/security/eorprovider-com/eorprovider-com-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://eorprovider.com/)
+- [Documentation](https://eorprovider.com/developers)
+- [Getting started](https://eorprovider.com/about)
+- [API reference](https://eorprovider.com/developers)
+- [Support](https://eorprovider.com/contact)
+- [Privacy policy](https://eorprovider.com/about#privacy)
+
+## API Evangelist rating
+
+**Kin Score 34.1** — thin · rubric 0.43.0 · scored 2026-12-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 60.7 |
+| Contract quality | 38.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 41.9 |
+| Access clarity | 8.5 |
+
+**Agent readiness 21.3** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 10.6** — Employment & Payroll
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/eorprovider-com/](https://apis.io/providers/eorprovider-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for EOR Provider: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/eorprovider-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
